@@ -1,4 +1,4 @@
-Those are the suggestions raised to the project
+Those are the suggestions raised for the project
 
 * Add filters by price, brand, color, etc;
 * Add the shipping price shown on the product;
